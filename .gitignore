@@ -1,0 +1,6 @@
+temp*
+heat_equation_*
+hostfile
+.agents
+results/
+.venv/

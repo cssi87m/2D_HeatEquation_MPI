@@ -1,0 +1,2 @@
+master slots=8
+node-minh slots=8
